@@ -1,4 +1,3 @@
-## Boas práticas
 Para mantermos um repositório bem organizado, limpo e protegido, podemos utilizar algumas boas práticas, não são obrigatórias mas ajudam a se concentrar no que é necessário no projeto e não perder tempo com coisas pequenas, ajudando também depois na busca por um código passado: 
    * Regra nas branchs principais para apenas aceitar Pull Requests e não commits diretos.
    * Regra para que todos os PRs so possão ser mergeados após a pipeline passar.
