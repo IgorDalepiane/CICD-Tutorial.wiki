@@ -27,9 +27,19 @@ Certos projetos necessitam de alguns programas ou ferramentas instaladas no comp
 ![image](https://user-images.githubusercontent.com/9628068/170933945-bc7a0345-2f2c-46b0-9b57-789c4e286100.png)
 
 ## Passos importantes
+Todos os passos estão presentes nos arquivos deste próprio repositório. 
+
 ### Build
+Neste passo nós compilamos o projeto para termos certeza que nenhum erro acontecerá com as novas mudanças implementadas. Utlizando NestJs, primeiramente instalamos as dependencias do projeto e depois executamos o comando build.
+
+![image](https://user-images.githubusercontent.com/9628068/170938008-8d0121a9-b228-4e5a-bf69-57d5aae388fe.png)
+![image](https://user-images.githubusercontent.com/9628068/170938039-44805b06-e97e-472f-92f4-3ff740875deb.png)
+
 ### Test
-### Format
+Não basta o projeto estar sendo compilado sem problemas, temos que ter certeza que todos os testes estão verdes, para isso simplesmente rodamos o comando de testes da tecnologia do projeto, como estamos utilizando NestJs, o comando é "npm run test".
+
+![image](https://user-images.githubusercontent.com/9628068/170938347-c117259a-8430-4f8e-938c-d2ffc48d6cd3.png)
+
 ### Confirmação
 Este passo é muito importante quando estamos trabalhando com deploys em ambiente de produção, portanto pedimos o consentimento de pessoas autorizadas a realizar o deploy.
 
@@ -56,5 +66,19 @@ Logo, a pipeline não será executada até que seja feita a autorização.
 
 <img src="https://user-images.githubusercontent.com/9628068/170935713-e84bb70b-960d-40a5-a2f0-ca883bbc3a89.png" width=600 />
 
-
 ### Deploy
+Logo para o deploy, devemos escolher em que lugar vamos realiza-lo, neste exemplo foi usado o Heroku. 
+
+Primeiramente devemos criar o projeto no proprio Heroku, e logo após copiaremos a API Key, que será necessária para fazer o deploy a partir da pipeline. Conseguimos ela, nas configurações da conta no final da página.
+
+![image](https://user-images.githubusercontent.com/9628068/170939067-b9fc42df-c9d0-4bef-a5a6-0065b6aec1c5.png)
+
+Após, devemos colocar essa variável dentro do nosso repositório, mas como é um dado sensivel, não podemos deixar visivel em qualquer lugar, logo na aba de "Settings" -> "Secrets" -> "Actions" setaremos um novo secret com o nome de "HEROKU_API_KEY".
+
+![image](https://user-images.githubusercontent.com/9628068/170940117-9c4962f0-4fee-4176-ac32-7b3f3e9c92a8.png)
+
+Depois utilizaremos um pacote para fazer o deploy para nós, ele precisa de algumas variaveis como "heroku_api_key", "heroku_app_name" (nome do projeto no hiroku), "heroku_email" (email do dono do projeto no heroku) e "usedocker".
+
+![image](https://user-images.githubusercontent.com/9628068/170939737-e757fc6e-96ac-4d41-a59d-f382b8ad02ab.png)
+
+
