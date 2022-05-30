@@ -1,5 +1,0 @@
-## CircleCI
-
-## TravisCI
-
-## Jenkins
