@@ -31,4 +31,30 @@ Certos projetos necessitam de alguns programas ou ferramentas instaladas no comp
 ### Test
 ### Format
 ### Confirmação
+Este passo é muito importante quando estamos trabalhando com deploys em ambiente de produção, portanto pedimos o consentimento de pessoas autorizadas a realizar o deploy.
+
+>Podemos definir essa proteção criando o ambiente de produção na aba de ambientes do próprio GitHub.
+
+<img src="https://user-images.githubusercontent.com/9628068/170935237-e90ac4b3-5e1e-4cd1-a54c-ead0e9cef246.png" width=900 />
+
+***
+
+Neste exeplo o ambiente foi nomeado como "prod" e este deve ser referenciado no arquivo do workflow, no passo de deploy.
+
+<img src="https://user-images.githubusercontent.com/9628068/170935282-ee76fda6-442b-4177-a5b4-da3025664ebb.png" width=300 />
+<img src="https://user-images.githubusercontent.com/9628068/170935140-f99ae519-a11d-4ddc-81aa-235ced487829.png" width=300 />
+
+***
+
+Definindo nas configurações quais pessoas serão responsáveis pela autorização.
+
+<img src="https://user-images.githubusercontent.com/9628068/170935757-01d09806-1f34-4c90-86ae-1ca49a6b56b8.png" width=600 />
+
+***
+
+Logo, a pipeline não será executada até que seja feita a autorização.
+
+<img src="https://user-images.githubusercontent.com/9628068/170935713-e84bb70b-960d-40a5-a2f0-ca883bbc3a89.png" width=600 />
+
+
 ### Deploy
