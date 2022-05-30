@@ -1,1 +1,1 @@
-Welcome to the CICD-Tutorial wiki!
+Use o navegador a direita para visualizar as páginas.
