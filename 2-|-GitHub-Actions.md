@@ -89,4 +89,11 @@ Depois utilizaremos um pacote para fazer o deploy para nós, ele precisa de algu
 
 ![image](https://user-images.githubusercontent.com/9628068/170939737-e757fc6e-96ac-4d41-a59d-f382b8ad02ab.png)
 
+E então quando realizarmos o deploy da nossa aplicação, podemos acompanhar os logs pelo console do Hiroku que pode ser aberto em "More" -> "Open logs".
+
+![image](https://user-images.githubusercontent.com/9628068/171105429-5c08450d-9f1b-43fd-8213-430dba1f09f7.png)
+
+![image](https://user-images.githubusercontent.com/9628068/171105299-0cce543d-be4c-44e8-81df-318f6b1bf58b.png)
+
+
 
