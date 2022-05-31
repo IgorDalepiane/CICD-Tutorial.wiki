@@ -8,6 +8,8 @@ Podemos também criar o nosso próprio workflow do zero, para isso precisamos cr
 
 ## Como especificar a branch?
 
+>[Material de apoio](https://docs.github.com/pt/actions/using-workflows/workflow-syntax-for-github-actions)
+
 A importância de especificarmos para qual branch aquele workflow sera aplicado, é que muitas vezes apenas queremos que certos passos mais demorados ou que tenham uma grande importância, por exemplo, um deploy da aplicação, só sejam feitos nas branches adequadas, por outro lado, tudo seria um caos.
 
 Para fazer isso logo no começo usamos a notação "on" que aceita diversos parâmetros de controle, mas para este tutorial vamos utilizar o "push", que será executado sempre quando houver um commit em uma certa branch. Mas para o workflow saber qual branch sera aplicado, usamos o termo "branches" passando as escolhidas logo abaixo.
@@ -67,7 +69,7 @@ Logo, a pipeline não será executada até que seja feita a autorização.
 <img src="https://user-images.githubusercontent.com/9628068/170935713-e84bb70b-960d-40a5-a2f0-ca883bbc3a89.png" width=600 />
 
 ### Deploy
-Logo para o deploy, devemos escolher em que lugar vamos o realizar, neste exemplo foi usado o Heroku.
+Logo para o deploy, devemos escolher em que lugar vamos o realizar, neste exemplo foi usado o [Heroku](https://devcenter.heroku.com/categories/reference).
 
 Primeiramente devemos criar o projeto no próprio Heroku, após criar a conta e estar na tela de listagem de seus projetos, clique em "New" -> "Create new app"
 
