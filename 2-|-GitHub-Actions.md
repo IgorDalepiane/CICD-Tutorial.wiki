@@ -69,7 +69,15 @@ Logo, a pipeline não será executada até que seja feita a autorização.
 ### Deploy
 Logo para o deploy, devemos escolher em que lugar vamos o realizar, neste exemplo foi usado o Heroku.
 
-Primeiramente devemos criar o projeto no próprio Heroku, e logo após copiaremos a API Key, que será necessária para fazer o deploy a partir da pipeline. Conseguimos ela, nas configurações da conta no final da página.
+Primeiramente devemos criar o projeto no próprio Heroku, após criar a conta e estar na tela de listagem de seus projetos, clique em "New" -> "Create new app"
+
+![image](https://user-images.githubusercontent.com/9628068/171103621-be59fd30-a344-4b87-abf3-95304298b6bd.png)
+
+Depois, apenas coloque um nome que esteja disponível e crie seu projeto.
+
+![image](https://user-images.githubusercontent.com/9628068/171103875-4afda4b3-b28c-401b-a250-00badb7e392a.png)
+
+Logo após copiaremos a API Key, que será necessária para fazer o deploy a partir da pipeline. Conseguimos ela, nas configurações da conta no final da página.
 
 ![image](https://user-images.githubusercontent.com/9628068/170939067-b9fc42df-c9d0-4bef-a5a6-0065b6aec1c5.png)
 
