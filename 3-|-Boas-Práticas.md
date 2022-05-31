@@ -48,6 +48,6 @@ Nome da branch
 
 <img src="https://user-images.githubusercontent.com/9628068/170895553-b8e83fcf-cda1-4374-9695-9f3eac540911.png" width="600">
 
-* Adotar um padrão de nomeação das branchs criadas, por exemplo, quando for para uma nova funcionalidade: "feature/nome-da-feature", ou para uma correção de bug: "bug-fix/nome-do-bug", ou até para versões do projeto: "release/1.0.0".
+* Adotar um padrão de nomeação das branchs criadas, por exemplo, quando for para uma nova funcionalidade: "feature/nome-da-feature", ou para uma correção de bug: "bug-fix/nome-do-bug", ou até para versões do projeto: "release/1.0.0". [Material de apoio](https://codingsight.com/git-branching-naming-convention-best-practices/)
 
-* Para melhorar o desempenho da aplicação podemos utilizar o Docker para se tornar mais simples o deploy e a escalabilidade da aplicação. Para isso devemos criar uma Dockerfile na raiz do projeto com os passos para criar a imagem do projeto. Neste repositório não foi explorado por completo esta área, apenas a criação manual do contêiner pode ser feita.
+* Para melhorar o desempenho da aplicação podemos utilizar o Docker para se tornar mais simples o deploy e a escalabilidade da aplicação. Para isso devemos criar uma Dockerfile na raiz do projeto com os passos para criar a imagem do projeto. Neste repositório não foi explorado por completo esta área, apenas a criação manual do contêiner pode ser feita. [Material de apoio](https://medium.com/trainingcenter/dockerizando-sua-aplica%C3%A7%C3%A3o-e18969613f4b)
