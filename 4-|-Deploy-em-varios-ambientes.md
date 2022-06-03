@@ -1,21 +1,21 @@
 Para termos o processo de integração contínua completa, temos que suportar deploy em todos os ambientes, existem termos diferentes para representar esses ambientes, mas basicamente são três:
 * Ambiente de desenvolvimento (DEV ou DLY)
 * Ambiente de testes (QA ou INT)
-* Ambiente de produção (PROD)
+* Ambiente de produção (PROD).
 
-Para isto ser possível, devemos representar isto no nosso arquivo de pipeline, neste repositório eu representei cada ambiente com um arquivo separado, para ser mais intuitivo, mas fique a vontade como implementar.
+Para isto ser possível, devemos representar isto no nosso arquivo de pipeline, neste repositório representei cada ambiente com um arquivo separado, para ser mais intuitivo, mas fique a vontade como implementar.
 
 ## Heroku
 
-No lado do Hiroku devemos criar um projeto para cada ambiente, tendo cada um a sua URL de acesso específica. Logo, temos que especificar no nosso pipeline, o nome do projeto adequado, por exemplo para o ambiente de dev:
+No lado do Hiroku devemos criar um projeto para cada ambiente, tendo cada um, a sua URL de acesso específica. Logo, temos que especificar no nosso pipeline, o nome do projeto adequado, por exemplo, para o ambiente de DEV:
 
 ![image](https://user-images.githubusercontent.com/9628068/171779744-ea2e504c-2896-40a3-aabc-eb3dfceb730b.png)
 
 ## Banco de dados
 
-> Uma maneira muito facíl de criar banco de dados SQL online de graça, é utilizando o site [freesqldatabase](https://www.freesqldatabase.com/), temos direito de até 3 bancos de dados com este site.
+> Uma maneira muito fácil de criar banco de dados SQL online de graça, é utilizando o site [freesqldatabase](https://www.freesqldatabase.com/), temos direito de até 3 bancos de dados com este site.
 
-Após a criação do banco de dados, você recebera um email com as credenciais do banco. Com elas você consegue utilizar no seu projeto, ou se conectar pelo [phpMyAdmin](https://www.phpmyadmin.co/index.php), email das credenciais:
+Após a criação do banco de dados, você recebera um e-mail com as credenciais do banco. Com elas você consegue utilizar no seu projeto, ou se conectar pelo [phpMyAdmin](https://www.phpmyadmin.co/index.php), e-mail das credenciais:
 
 ![pass](https://user-images.githubusercontent.com/9628068/171781122-dd85d8dc-f4d1-41f8-af8a-205c8d287bca.png)
 
@@ -31,7 +31,7 @@ Uma ideia de como ficaria no seu projeto (Java):
 ***
 
 
-Lembrando que por ser instâncias diferentes e situações diferentes, devemos também possuir um banco de dados para cada ambiente. Para isso utilizaremos as variáveis de ambiente do Heroku para cuidar dessa parte. Com elas nós definimos, por exemplo, no projeto do ambiente DEV no Heroku, a Connection String do banco de dados para DEV apenas, e isto para os outros ambientes também.
+Lembrando que por ser instâncias diferentes e situações diferentes, devemos também possuir um banco de dados para cada ambiente. Para isso utilizaremos as variáveis de ambiente do Heroku para cuidar dessa parte. Com elas definimos, por exemplo, no projeto do ambiente DEV no Heroku, a Connection String do banco de dados para DEV apenas, e isto para os outros ambientes também.
 
 ![image](https://user-images.githubusercontent.com/9628068/171782670-3fb9eb45-5bd4-40ba-9331-2d97c717f74f.png)
 >Fonte: Professor Fabio Paulo Basso
@@ -48,4 +48,4 @@ Por outro lado, você também deve fazer com que o seu projeto utilize o valor d
 
 ### Ponto de atenção
 
-É de extrema importância que as 'migrations' do banco de dados sejam salvas com backups periódicos pelo lado da equipe. É uma boa prática também, deixar preparado algumas 'seeds', que são basicamente dados iniciais pré-cadastrados em um banco de dados, como alguns usuários/produtos por exemplo. Isto facilita o trabalho quando temos que apagar todo o banco de dados por algum motivo. 
+É de extrema importância que as 'migrations' do banco de dados sejam salvas com backups periódicos pelo lado da equipe. É uma boa prática também, deixar preparado algumas 'seeds', que são basicamente dados iniciais pré-cadastrados em um banco de dados, como alguns usuários/produtos, por exemplo. Isto facilita o trabalho quando temos que apagar todo o banco de dados por algum motivo.
