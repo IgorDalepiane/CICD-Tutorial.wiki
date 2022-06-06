@@ -48,4 +48,4 @@ Por outro lado, você também deve fazer com que o seu projeto utilize o valor d
 
 ### Ponto de atenção
 
-É de extrema importância que as 'migrations' do banco de dados sejam salvas com backups periódicos pelo lado da equipe. É uma boa prática também, deixar preparado algumas 'seeds', que são basicamente dados iniciais pré-cadastrados em um banco de dados, como alguns usuários/produtos, por exemplo. Isto facilita o trabalho quando temos que apagar todo o banco de dados por algum motivo.
+É de extrema importância que as 'migrations' do banco de dados sejam salvas com backups periódicos pelo lado da equipe. É uma boa prática também, deixar preparado algumas 'seeds', que são basicamente dados iniciais pré-cadastrados em um banco de dados, como alguns usuários/produtos, por exemplo. Isto facilita o trabalho quando temos que apagar todo o banco de dados (apenas em ambientes de desenvolvimento), por algum motivo.
