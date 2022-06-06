@@ -7,7 +7,7 @@ Para isto ser possível, devemos representar isto no nosso arquivo de pipeline, 
 
 ## Heroku
 
-No lado do Hiroku devemos criar um projeto para cada ambiente, tendo cada um, a sua URL de acesso específica. Logo, temos que especificar no nosso pipeline, o nome do projeto adequado, por exemplo, para o ambiente de DEV:
+No lado do Heroku devemos criar um projeto para cada ambiente, tendo cada um, a sua URL de acesso específica. Logo, temos que especificar no nosso pipeline, o nome do projeto adequado, por exemplo, para o ambiente de DEV:
 
 ![image](https://user-images.githubusercontent.com/9628068/171779744-ea2e504c-2896-40a3-aabc-eb3dfceb730b.png)
 
