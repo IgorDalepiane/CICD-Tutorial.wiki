@@ -87,11 +87,11 @@ Após, devemos colocar essa variável dentro do nosso repositório, mas como é 
 
 ![image](https://user-images.githubusercontent.com/9628068/170940117-9c4962f0-4fee-4176-ac32-7b3f3e9c92a8.png)
 
-Depois utilizaremos um pacote para fazer o deploy para nós, ele precisa de algumas variáveis como "heroku_api_key", "heroku_app_name" (nome do projeto no hiroku), "heroku_email" (e-mail do dono do projeto no heroku) e "usedocker".
+Depois utilizaremos um pacote para fazer o deploy para nós, ele precisa de algumas variáveis como "heroku_api_key", "heroku_app_name" (nome do projeto no heroku), "heroku_email" (e-mail do dono do projeto no heroku) e "usedocker".
 
 ![image](https://user-images.githubusercontent.com/9628068/170939737-e757fc6e-96ac-4d41-a59d-f382b8ad02ab.png)
 
-E então quando realizarmos o deploy da nossa aplicação, podemos acompanhar os logs pelo console do Hiroku que pode ser aberto em "More" -> "View logs".
+E então quando realizarmos o deploy da nossa aplicação, podemos acompanhar os logs pelo console do Heroku que pode ser aberto em "More" -> "View logs".
 
 ![image](https://user-images.githubusercontent.com/9628068/171105429-5c08450d-9f1b-43fd-8213-430dba1f09f7.png)
 
